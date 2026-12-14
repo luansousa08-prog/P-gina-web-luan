@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clube de ideias</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="limite topo-conteudo">
+      <div>
+        <h1>Clube de ideias</h1>
+        <p>Projetos, criatividade e aprendizado.</p>
+      </div>
+      <a class="link-topo" href="#projetos">Ver projetos</a>
+    </div>
+  </header>
+
+  <main class="limite">
+    <section class="introducao">
+      <h2>Inspire-se e participe!</h2>
+      <p>Conheça três ideias da comunidade. Você pode curtir ou descurtir cada projeto. Os contadores são interativos e funcionam nesta página.</p>
+    </section>
+
+    <section id="projetos" class="grade-projetos" aria-label="Lista de projetos">
+      <article class="cartao">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="Computador em uma mesa de trabalho">
+        <div class="cartao-conteudo">
+          <h3>Meu primeiro site</h3>
+          <p>Uma página simples criada para praticar HTML e CSS.</p>
+          <div class="acoes">
+            <button class="botao-like" type="button" aria-pressed="false">♡ Curtir <span class="contador">0</span></button>
+            <button class="botao-dislike" type="button" aria-pressed="false">Descurtir <span class="contador">0</span></button>
+          </div>
+          <p class="mensagem" aria-live="polite"></p>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Pessoa estudando com um notebook">
+        <div class="cartao-conteudo">
+          <h3>Rotina de estudos</h3>
+          <p>Uma ideia para organizar tarefas e acompanhar aprendizados.</p>
+          <div class="acoes">
+            <button class="botao-like" type="button" aria-pressed="false">♡ Curtir <span class="contador">0</span></button>
+            <button class="botao-dislike" type="button" aria-pressed="false">Descurtir <span class="contador">0</span></button>
+          </div>
+          <p class="mensagem" aria-live="polite"></p>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900" alt="Equipe colaborando em uma mesa">
+        <div class="cartao-conteudo">
+          <h3>Trabalho em equipe</h3>
+          <p>Uma proposta para compartilhar ideias e construir algo junto.</p>
+          <div class="acoes">
+            <button class="botao-like" type="button" aria-pressed="false">♡ Curtir <span class="contador">0</span></button>
+            <button class="botao-dislike" type="button" aria-pressed="false">Descurtir <span class="contador">0</span></button>
+          </div>
+          <p class="mensagem" aria-live="polite"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto educacional — HTML, CSS, Flexbox e JavaScript.</p>
+  </footer>
+</body>
+</html>
